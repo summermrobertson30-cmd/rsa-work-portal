@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - RSA Portal</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <button onclick="goTo('dashboard')">Dashboard</button>
+      <button onclick="goTo('call-scripts')">Call Scripts</button>
+      <button onclick="goTo('lead-tracker')">Lead Tracker</button>
+      <button onclick="goTo('calendar')">Calendar</button>
+      <button onclick="goTo('text-generator')">Text Generator</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Dashboard</h1>
+
+    <div class="stats">
+      <div class="card">Calls Today: 0</div>
+      <div class="card">Audits Booked: 0</div>
+      <div class="card">Follow-Ups: 0</div>
+      <div class="card">Upcoming Audits: 0</div>
+    </div>
+
+    <table class="schedule">
+      <thead>
+        <tr>
+          <th>Business</th>
+          <th>Phone</th>
+          <th>Status</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Example Business</td>
+          <td>555-1234</td>
+          <td>No Answer</td>
+          <td>Follow up Friday</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>
